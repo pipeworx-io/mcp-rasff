@@ -1,0 +1,33 @@
+{
+  "name": "@pipeworx/mcp-rasff",
+  "version": "0.1.0",
+  "description": "EU food and feed safety alerts from the European Commission's Rapid Alert System for Food and Feed (RASFF): search notifications by hazard, product, country and date, and read one notification's findings, measures and countries.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./tools.json": "./tools.json",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "mcp-rasff": "bin/cli.js"
+  },
+  "files": ["bin/", "lib/", "tools.json", "server.json"],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["mcp", "mcp-server", "model-context-protocol", "pipeworx", "rasff"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pipeworx-io/mcp-rasff.git"
+  },
+  "mcpName": "io.github.pipeworx-io/rasff",
+  "pipeworx": {
+    "mode": "gateway",
+    "slug": "rasff",
+    "gatewaySlug": "rasff",
+    "sourceHash": "v1-59d118c3025e6965aa0f6546bad4838f709a3963e856867ab25bad6a3663b15d",
+    "sourceCommit": "fc08adf49a1235bc088cb8c413f49c23164f5b4e"
+  }
+}
